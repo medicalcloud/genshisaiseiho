@@ -1,0 +1,21 @@
+title: 厳氏済生方 原文・現代語訳
+description: 宋の厳用和『濟生方』（嚴氏濟生方）の原文（句読点つき）、校異・校訂・注釈、日本語訳（全692単位）
+lang: ja
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+plugins:
+  - jekyll-relative-links
+  - jekyll-optional-front-matter
+relative_links:
+  enabled: true
+  collections: false
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+exclude:
+  - README.md
+  - LICENSE
